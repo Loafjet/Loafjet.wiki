@@ -2,15 +2,26 @@
 <img src = "https://user-images.githubusercontent.com/56252259/105874888-21ac6480-6023-11eb-9915-954f2d41f5d0.png" width = 800, height = 400>
 </p>
 
+<p align="center">
+<a href="https://gokulnair-2001.medium.com/loafjet-a-toast-replacement-for-swift-3fd9a1563401"><img src="https://user-images.githubusercontent.com/56252259/112606155-0fda1880-8e3e-11eb-94b8-3e3db08fe822.png" width = 50, height = 50></img></a>
+<a href="https://dev.to/gokulnair2001/loafjet-a-toast-replacement-for-swift-51e0"><img src="https://user-images.githubusercontent.com/56252259/114194494-308d8c80-996d-11eb-9ad5-46fde7028a3f.png" width = 50, height = 50></img></a>
+</p>
+
+<p align="center">
+Do follow our blog pages 📃
+</p>
+
 # Loafjet 🚀
 
-[![LCS Status](https://img.shields.io/travis/gokulnair2001/Loafjet.svg?style=flat)](https://travis-ci.org/gokulnair2001/Loafjet)
 [![Versions](https://img.shields.io/cocoapods/v/Loafjet.svg?style=flat)](https://cocoapods.org/pods/Loafjet)
 ![Badgse](https://img.shields.io/badge/License-MIT-yellow) 
 [![Platform](https://img.shields.io/cocoapods/p/Loafjet.svg?style=flat)](https://cocoapods.org/pods/Loafjet)
+![Badge](https://img.shields.io/badge/Xcode-12.0-green)
+![badge](https://img.shields.io/badge/Swift-5.1-red)
+![Badgse](https://img.shields.io/badge/RepoSize-27kb-brown)
 
 ## About 📒
-Loafjet is a Toast(Loaf) generator library which allows the user to add customised Toasts to his/her projects. Loafjet comes with various types of Toast Animations as well as Toast Positions. It can be used to add gradient and plain toasts. Loafjet comes with extra features like Popup Card and Loading Indicator which can be customised according to your needs.
+Loafjet is a ***light weight*** Toast(Loaf) generator library which allows the user to add customised Toasts to their projects. Loafjet comes with various types of Toast Animations as well as Toast Positions. It can be used to add gradient and plain toasts. Loafjet comes with extra features like Popup Card and Loading Indicator which can be customised according to your needs.
 
 ## Now Customise Like Apple  !
 
@@ -22,7 +33,7 @@ Loafjet is a Toast(Loaf) generator library which allows the user to add customis
 
 ## Installation 🌏
 
-Loafjet is available through [CocoaPods](https://cocoapods.org). To install
+Loafjet is available through [CocoaPods](https://cocoapods.org/pods/Loafjet). To install
 it, simply add the following line to your Podfile:
 
 ```ruby
@@ -50,7 +61,7 @@ Loaf.PlainLoaf(message: "Message goes here", position: .Bottom, animationDirecti
 | --- |
 |<img width="345" alt="Screenshot 2021-01-27 at 12 31 14 PM" src="https://user-images.githubusercontent.com/56252259/105955014-9b803480-609b-11eb-91f5-2b60732bea50.png"> |
 
-* This is the most basic Loafjet you can make with least line of code 👆.
+* This is the most basic Loafjet that you can make with least line of code 👆.
 * Below all Loafjet types are mentioned , have a look on it 😊.
 
 ### Plain Loaf
@@ -88,6 +99,19 @@ Loaf.PopupCard(message: String, position: LoafPosition, bgColor1: UIColor, bgCol
 Loaf.PopupCard(message: String, position:LoafPosition, loafWidth:CGFloat, loafHeight:CGFloat, cornerRadius: CGFloat, fontStyle: String, fontSize: CGFloat, bgColor1: UIColor, bgColor2: UIColor, fontColor: UIColor, loafImage: String?, duration: TimeInterval, blurEffect: UIBlurEffectStyle?, loafjetView: UIView)
 ```
 * Popup Card [Demo Photo 🌁](https://github.com/Loafjet/Loafjet/blob/master/README.md#loafjet--1)
+
+### Dash Board
+```swift
+* With Default Parameters 📗
+
+Loaf.dashBoard(dashImage: String, dashTitle: String, dashContent: String, dashButtonTitle: String, mainView: UIView)
+
+* Without Default Parameters 📘
+
+Loaf.dashBoard(dashSpacing: CGFloat, dashRadius: CGFloat, dashColor: UIColor, dashImage: String, dashImageRadius: CGFloat, dashTitle: String, dashTitleColor: UIColor, dashContent: String, dashContentColor: UIColor, dashButtonTitle: String, dashButtonTitleColor: UIColor, dashButtonColor: UIColor, dashButtonRadius: CGFloat, dashButtonBorderColor: UIColor, dashButtonBorderWidth: CGFloat, dashDuration: TimeInterval, mainView: UIView)
+
+```
+* Dash Board [Demo Photo 🌁](https://github.com/Loafjet/Loafjet/blob/master/README.md#dash-board-1)
 
 ### LoafWheel
 ```swift
@@ -189,14 +213,50 @@ Bottom | ✅ | ✅ | ❌ | ✅
 # Loafjet + 
 ### Additional features
 
-* `Gradient Loafwheel` & `Popup card` are the additional customisation which you get in Loafjet🥳.
+* `Dash Board`,`Gradient Loafwheel` & `Popup card` are the additional customisation which you get in Loafjet🥳.
 
 |Popup Card|Loaf Wheel|
 |-- | -- |
 |<img src="https://user-images.githubusercontent.com/56252259/107311069-b13a2480-6ab3-11eb-8e06-9c9fc6cba61d.gif" width="345" height="300"/>|<img src="https://user-images.githubusercontent.com/56252259/107311073-b303e800-6ab3-11eb-9783-27a01fad8c4a.gif" width="345" height="300"/>|
 
+## Dash Board 
+* These are some possible ways of customisation 💡 
+
+| Loafjet Proprietary | Alert Style | Successful Style |
+|-- |-- |-- |
+|<img width="245" alt="Screenshot 2021-01-27 at 2 04 10 AM" src="https://user-images.githubusercontent.com/56252259/113347394-be0c2380-9352-11eb-94f2-007051484985.png"> |<img width="245" alt="Screenshot 2021-01-27 at 2 04 10 AM" src="https://user-images.githubusercontent.com/56252259/113347390-bcdaf680-9352-11eb-8066-34c3ff8477dc.png"> | <img width="245" alt="Screenshot 2021-01-27 at 2 04 10 AM" src="https://user-images.githubusercontent.com/56252259/113347940-8c478c80-9353-11eb-8a12-07a81176b5bd.png">|
+
+### Dark \ Light Mode Support 🔦
+
+| Dark Mode | Light Mode |
+|-- |-- |
+| <img width="245" alt="Screenshot 2021-01-27 at 2 04 10 AM" src="https://user-images.githubusercontent.com/56252259/113347792-4be80e80-9353-11eb-9715-bd0c77da3f85.png">|<img width="245" alt="Screenshot 2021-01-27 at 2 04 10 AM" src="https://user-images.githubusercontent.com/56252259/113347784-4985b480-9353-11eb-944c-92a71905239c.png"> |
+
+* The above shown are some possible ways, How you can customise?, do try making your own and send it to us [here 📲](gokulnair.2001@gmail.com)
 * What are you waiting for, write `pod Loafjet` and `pod install` it .
 * Done?, Now enjoy using Loafjet🚀.
+
+# Portrait + Landscape Support 🔄
+* Loafjet is made with Landscape + Portrait support* 🔓.
+* Now You can use your favourite Loaf without taking care of orientation🌀.
+* Have a look on your favourite Loafjet supports 📇
+
+Loafjet | Portrait | Landscape
+-- | -- | --
+Plain Loaf |  ✅ | ✅
+Gradient Loaf |  ✅ | ✅
+Popup Card |  ✅ | ✅
+Dash Board |  ✅ | ❌
+Loaf Wheel |  ✅ | ✅
+
+* Other than Dash board all the Loafjets support every type of orientation 🎚.
+* Dash Board Landscape support will be added soon, stay tuned 💻
+
+ 
+<!-- | Landscape Demo |
+|-- |
+|<img src="https://user-images.githubusercontent.com/56252259/113085542-abcca100-91fd-11eb-81b1-3ded381efee9.gif" width="600" height="300"/>|
+-->
 
 # Video Demo 🎥
 
@@ -208,7 +268,7 @@ Bottom | ✅ | ✅ | ❌ | ✅
 |-- | -- |
 |<img src="https://user-images.githubusercontent.com/56252259/107311053-ac757080-6ab3-11eb-9e86-a50c0a68042d.gif" width="300" height="100"/>|<img src="https://user-images.githubusercontent.com/56252259/107311058-af706100-6ab3-11eb-9229-02ce2cf8be21.gif" width="300" height="100"/>|
 
-* This are some possible ```Position X Animation``` combination, Loafjet supports various other [combinations](https://github.com/Loafjet/Loafjet/blob/master/README.md#combination-of-position-and-animations-) too.
+* These are some possible ```Position X Animation``` combination, Loafjet supports various other [combinations](https://github.com/Loafjet/Loafjet/blob/master/README.md#combination-of-position-and-animations-) too.
 
 ## Instructions ⚠️
 
@@ -262,8 +322,18 @@ Loafjet is available under the MIT license. See the [LICENSE](https://github.com
 * Device running on iOS/iPadOS 12.0+ versions 📱.
 * Swift 5.1+ 💻
 
+# Community 🍕
+* Want to be a part of our Organisation 🚀, then:
+* Mail us [here](gokulnair.2001@gmail.com) ✉️
+* Do mention the following things: <br> 
+      1. Reason <br>
+      2. Motive <br>
+      3. Skills <br>
+      4. What you liked abou Loafjet❤️ <br>
+* We are eager to read you mail⚡️!
+
 ## Like the Project ?
-If you like using any of my projects or like what I'm doing, please consider backing me with appreciating my work: [Message me](https://www.linkedin.com/in/gokul-r-nair/)🥰
+If you like using any of my projects or like what I'm doing, please consider backing me with appreciating my work: [Message me](https://twitter.com/GokulNair2303)🥰
 
 [<img width="200" alt="BMC logo+wordmark - Black" src="https://cdn.buymeacoffee.com/buttons/v2/default-red.png">](https://www.buymeacoffee.com/gokulnair)
 
@@ -272,7 +342,7 @@ OR
 **Drop a star ⭐ if you find this project interesting!**
 
 **If you ❤️ the project then there is a gift for you:**
-* [Gift From Loafjet Organisation](https://ibb.co/fXYn0Ym)
+* [Gift From Loafjet Organisation](https://loafjet.github.io/LoafjetLogo.github.io/)
 * Set the following image as your iPhone's Lock Screen wallpaper and see the magic 🪄.
 * Thank Me later by giving a ⭐️ to Loafjet🚀 .
 
